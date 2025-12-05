@@ -1,0 +1,640 @@
+<html lang="en"><head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+            <title>ccbp test reporter</title>
+            <link href="https://unpkg.com/tailwindcss@^1.0/dist/tailwind.min.css" rel="stylesheet">
+            <link rel="preconnect" href="https://fonts.gstatic.com">
+	        <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+            <script src="https://kit.fontawesome.com/522ee478c4.js" crossorigin="anonymous"></script>
+            <script src="https://cdnjs.cloudflare.com/ajax/libs/alpinejs/2.3.0/alpine.js"></script>
+            <script src="js/view.js"></script>
+        </head><body><div id="test-results">{
+  &quot;numFailedTestSuites&quot;: 2,
+  &quot;numFailedTests&quot;: 2,
+  &quot;numPassedTestSuites&quot;: 0,
+  &quot;numPassedTests&quot;: 31,
+  &quot;numPendingTestSuites&quot;: 0,
+  &quot;numPendingTests&quot;: 0,
+  &quot;numRuntimeErrorTestSuites&quot;: 0,
+  &quot;numTodoTests&quot;: 0,
+  &quot;numTotalTestSuites&quot;: 2,
+  &quot;numTotalTests&quot;: 33,
+  &quot;openHandles&quot;: [],
+  &quot;snapshot&quot;: {
+    &quot;added&quot;: 0,
+    &quot;didUpdate&quot;: false,
+    &quot;failure&quot;: false,
+    &quot;filesAdded&quot;: 0,
+    &quot;filesRemoved&quot;: 0,
+    &quot;filesRemovedList&quot;: [],
+    &quot;filesUnmatched&quot;: 0,
+    &quot;filesUpdated&quot;: 0,
+    &quot;matched&quot;: 0,
+    &quot;total&quot;: 0,
+    &quot;unchecked&quot;: 0,
+    &quot;uncheckedKeysByFile&quot;: [],
+    &quot;unmatched&quot;: 0,
+    &quot;updated&quot;: 0
+  },
+  &quot;startTime&quot;: 1764966885438,
+  &quot;success&quot;: false,
+  &quot;testResults&quot;: [
+    {
+      &quot;leaks&quot;: false,
+      &quot;numFailingTests&quot;: 1,
+      &quot;numPassingTests&quot;: 22,
+      &quot;numPendingTests&quot;: 0,
+      &quot;numTodoTests&quot;: 0,
+      &quot;openHandles&quot;: [],
+      &quot;perfStats&quot;: {
+        &quot;end&quot;: 1764966894494,
+        &quot;runtime&quot;: 7997,
+        &quot;slow&quot;: true,
+        &quot;start&quot;: 1764966886497
+      },
+      &quot;skipped&quot;: false,
+      &quot;snapshot&quot;: {
+        &quot;added&quot;: 0,
+        &quot;fileDeleted&quot;: false,
+        &quot;matched&quot;: 0,
+        &quot;unchecked&quot;: 0,
+        &quot;uncheckedKeys&quot;: [],
+        &quot;unmatched&quot;: 0,
+        &quot;updated&quot;: 0
+      },
+      &quot;testFilePath&quot;: &quot;/tmp/RJSCPV94IQ/src/__tests__/TeamMatches.js&quot;,
+      &quot;testResults&quot;: [
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 492,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsPage should consist of at least two HTML list items and the recent matches list received in the response should be rendered using a unique key as a prop for each recent match&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;Page should consist of at least two HTML list items and the recent matches list received in the response should be rendered using a unique key as a prop for each recent match&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_11&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 105,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML paragraph element with text content equal to the \&quot;umpires\&quot; in latest match details received in the response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML paragraph element with text content equal to the \&quot;umpires\&quot; in latest match details received in the response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_12&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 72,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;Error: The element(s) given to waitForElementToBeRemoved are already removed. waitForElementToBeRemoved requires that the element(s) exist(s) before waiting for removal.\n    at initialCheck (/tmp/RJSCPV94IQ/node_modules/.pnpm/@testing-library/dom@7.31.2/node_modules/@testing-library/dom/dist/wait-for-element-to-be-removed.js:16:11)\n    at waitForElementToBeRemoved (/tmp/RJSCPV94IQ/node_modules/.pnpm/@testing-library/dom@7.31.2/node_modules/@testing-library/dom/dist/wait-for-element-to-be-removed.js:39:3)\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPV94IQ/src/__tests__/TeamMatches.js:202:36)\n    at Promise.then.completed (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/utils.js:276:28)\n    at new Promise (&lt;anonymous&gt;)\n    at callAsyncCircusFn (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/utils.js:216:10)\n    at _callCircusTest (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/run.js:212:40)\n    at _runTest (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-runner@26.6.3/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-runner@26.6.3/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the Team Matches Route is opened, it should initially contain an HTML container element with testid attribute value as \&quot;loader\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the Team Matches Route is opened, it should initially contain an HTML container element with testid attribute value as \&quot;loader\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_13&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;Error: The element(s) given to waitForElementToBeRemoved are already removed. waitForElementToBeRemoved requires that the element(s) exist(s) before waiting for removal.&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 23,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the Team Matches Route is opened, an HTTP GET request should be made to the given teamMatchesApiUrl to get recent matches based on the team selected&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the Team Matches Route is opened, an HTTP GET request should be made to the given teamMatchesApiUrl to get recent matches based on the team selected&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_14&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 389,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML image element with alt as \&quot;team banner\&quot; and src value equal to the \&quot;team_banner_url\&quot; received in the response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML image element with alt as \&quot;team banner\&quot; and src value equal to the \&quot;team_banner_url\&quot; received in the response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_15&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 86,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML paragraph element with text content equal to the \&quot;competing_team\&quot; in latest match details received in the response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML paragraph element with text content equal to the \&quot;competing_team\&quot; in latest match details received in the response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_16&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 29,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML paragraph element with text content equal to the \&quot;date\&quot; in latest match details received in the response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML paragraph element with text content equal to the \&quot;date\&quot; in latest match details received in the response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_17&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 90,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML paragraph element with text content equal to the \&quot;venue\&quot; in latest match details received in the response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML paragraph element with text content equal to the \&quot;venue\&quot; in latest match details received in the response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_18&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 89,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML paragraph element with text content equal to the \&quot;result\&quot; in latest match details received in the response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML paragraph element with text content equal to the \&quot;result\&quot; in latest match details received in the response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_19&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 201,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of HTML image element with alt value as \&quot;latest match {competing_team}\&quot; and src value equal to the \&quot;competing_team_logo\&quot; in latest match details received in response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of HTML image element with alt value as \&quot;latest match {competing_team}\&quot; and src value equal to the \&quot;competing_team_logo\&quot; in latest match details received in response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_20&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 29,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of HTML paragraph element with text content equal to the \&quot;first_innings\&quot; in latest match details received in the response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of HTML paragraph element with text content equal to the \&quot;first_innings\&quot; in latest match details received in the response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_21&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 88,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML paragraph element with text content equal to the \&quot;second_innings\&quot; in latest match details received in the response &quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML paragraph element with text content equal to the \&quot;second_innings\&quot; in latest match details received in the response &quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_22&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 94,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML paragraph element with text content equal to the \&quot;man_of_the_match\&quot; in latest match details received in the response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML paragraph element with text content equal to the \&quot;man_of_the_match\&quot; in latest match details received in the response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_23&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 199,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of HTML image elements with alt as \&quot;competing team {competing_team}\&quot; and src value equal to the \&quot;competing_team_logo\&quot; in recent matches received in response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of HTML image elements with alt as \&quot;competing team {competing_team}\&quot; and src value equal to the \&quot;competing_team_logo\&quot; in recent matches received in response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_24&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 102,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of HTML paragraph elements with text content equal to the \&quot;competing_team\&quot; in recent matches received in the response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of HTML paragraph elements with text content equal to the \&quot;competing_team\&quot; in recent matches received in the response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_25&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 184,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of HTML paragraph elements with text content equal to the \&quot;result\&quot; in recent matches received in the response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of HTML paragraph elements with text content equal to the \&quot;result\&quot; in recent matches received in the response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_26&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 93,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of HTML paragraph elements with text content equal to the \&quot;match_status\&quot; in recent matches received in the response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of HTML paragraph elements with text content equal to the \&quot;match_status\&quot; in recent matches received in the response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_27&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 19,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen \&quot;/team-matches/:id\&quot; is provided in the URL, then the page should be navigated to the Team Matches Route and consists of the respective umpire names&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When \&quot;/team-matches/:id\&quot; is provided in the URL, then the page should be navigated to the Team Matches Route and consists of the respective umpire names&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_28&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 82,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the Team Matches Route is opened and back is clicked in the browser, then the page should be navigated to the Home Route&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the Team Matches Route is opened and back is clicked in the browser, then the page should be navigated to the Home Route&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_29&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 21,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request for the Team Matches Route is successful, display the Pie chart showing the statistics of that team match&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request for the Team Matches Route is successful, display the Pie chart showing the statistics of that team match&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_30&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 20,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made to the Team Matches Route is successful, the chart displaying the statistics of that team match should include chart legends using the \&quot;Legend\&quot; components provided by recharts&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made to the Team Matches Route is successful, the chart displaying the statistics of that team match should include chart legends using the \&quot;Legend\&quot; components provided by recharts&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_31&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 203,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML button element with text content as \&quot;Back\&quot; &quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Team Matches Route is successful, then the page should consist of an HTML button element with text content as \&quot;Back\&quot; &quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_32&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Team Matches Route tests&quot;
+          ],
+          &quot;duration&quot;: 34,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Team Matches Route testsWhen the Team Matches Route is opened and back button is clicked, then the page should be navigated to the Home Route&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the Team Matches Route is opened and back button is clicked, then the page should be navigated to the Home Route&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_33&quot;,
+          &quot;errorMessages&quot;: []
+        }
+      ],
+      &quot;failureMessage&quot;: &quot;  ● :::RJSCPEU9CC_TEST_SUITE_2:::Team Matches Route tests › :::RJSCPEU9CC_TEST_13:::When the Team Matches Route is opened, it should initially contain an HTML container element with testid attribute value as \&quot;loader\&quot;:::5:::\n\n    The element(s) given to waitForElementToBeRemoved are already removed. waitForElementToBeRemoved requires that the element(s) exist(s) before waiting for removal.\n\n      200 |   it(&#x27;:::RJSCPEU9CC_TEST_13:::When the Team Matches Route is opened, it should initially contain an HTML container element with testid attribute value as \&quot;loader\&quot;:::5:::&#x27;, async () =&gt; {\n      201 |     renderWithBrowserRouter(&lt;App /&gt;, {route: &#x27;/team-matches/KKR&#x27;})\n    &gt; 202 |     await waitForElementToBeRemoved(() =&gt; screen.queryByTestId(&#x27;loader&#x27;))\n          |                                    ^\n      203 |   })\n      204 |\n      205 |   it(&#x27;:::RJSCPEU9CC_TEST_14:::When the Team Matches Route is opened, an HTTP GET request should be made to the given teamMatchesApiUrl to get recent matches based on the team selected:::5:::&#x27;, async () =&gt; {\n\n      at initialCheck (node_modules/.pnpm/@testing-library/dom@7.31.2/node_modules/@testing-library/dom/dist/wait-for-element-to-be-removed.js:16:11)\n      at waitForElementToBeRemoved (node_modules/.pnpm/@testing-library/dom@7.31.2/node_modules/@testing-library/dom/dist/wait-for-element-to-be-removed.js:39:3)\n      at Object.&lt;anonymous&gt; (src/__tests__/TeamMatches.js:202:36)\n&quot;
+    },
+    {
+      &quot;leaks&quot;: false,
+      &quot;numFailingTests&quot;: 1,
+      &quot;numPassingTests&quot;: 9,
+      &quot;numPendingTests&quot;: 0,
+      &quot;numTodoTests&quot;: 0,
+      &quot;openHandles&quot;: [],
+      &quot;perfStats&quot;: {
+        &quot;end&quot;: 1764966897617,
+        &quot;runtime&quot;: 3111,
+        &quot;slow&quot;: false,
+        &quot;start&quot;: 1764966894506
+      },
+      &quot;skipped&quot;: false,
+      &quot;snapshot&quot;: {
+        &quot;added&quot;: 0,
+        &quot;fileDeleted&quot;: false,
+        &quot;matched&quot;: 0,
+        &quot;unchecked&quot;: 0,
+        &quot;uncheckedKeys&quot;: [],
+        &quot;unmatched&quot;: 0,
+        &quot;updated&quot;: 0
+      },
+      &quot;testFilePath&quot;: &quot;/tmp/RJSCPV94IQ/src/__tests__/IPLDashboard.js&quot;,
+      &quot;testResults&quot;: [
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 261,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Home Route testsPage should consist of at least two HTML list items and the teams list received in the response should be rendered using a unique key as a prop for each team card item&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;Page should consist of at least two HTML list items and the teams list received in the response should be rendered using a unique key as a prop for each team card item&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_1&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 102,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Home Route testsHome Route should consist of an HTML main heading element with text content as \&quot;IPL Dashboard\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;Home Route should consist of an HTML main heading element with text content as \&quot;IPL Dashboard\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_2&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 122,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Home Route testsHome Route should consist of an HTML image element with alt attribute value as \&quot;ipl logo\&quot; and src attribute value as the URL for IPL Logo image&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;Home Route should consist of an HTML image element with alt attribute value as \&quot;ipl logo\&quot; and src attribute value as the URL for IPL Logo image&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_3&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 7,
+          &quot;failureDetails&quot;: [
+            {}
+          ],
+          &quot;failureMessages&quot;: [
+            &quot;Error: The element(s) given to waitForElementToBeRemoved are already removed. waitForElementToBeRemoved requires that the element(s) exist(s) before waiting for removal.\n    at initialCheck (/tmp/RJSCPV94IQ/node_modules/.pnpm/@testing-library/dom@7.31.2/node_modules/@testing-library/dom/dist/wait-for-element-to-be-removed.js:16:11)\n    at waitForElementToBeRemoved (/tmp/RJSCPV94IQ/node_modules/.pnpm/@testing-library/dom@7.31.2/node_modules/@testing-library/dom/dist/wait-for-element-to-be-removed.js:39:3)\n    at Object.&lt;anonymous&gt; (/tmp/RJSCPV94IQ/src/__tests__/IPLDashboard.js:211:36)\n    at Promise.then.completed (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/utils.js:276:28)\n    at new Promise (&lt;anonymous&gt;)\n    at callAsyncCircusFn (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/utils.js:216:10)\n    at _callCircusTest (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/run.js:212:40)\n    at _runTest (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/run.js:149:3)\n    at _runTestsForDescribeBlock (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/run.js:63:9)\n    at _runTestsForDescribeBlock (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/run.js:57:9)\n    at run (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/run.js:25:3)\n    at runAndTransformResultsToJestFormat (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapterInit.js:176:21)\n    at jestAdapter (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-circus@26.6.0/node_modules/jest-circus/build/legacy-code-todo-rewrite/jestAdapter.js:109:19)\n    at runTestInternal (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-runner@26.6.3/node_modules/jest-runner/build/runTest.js:380:16)\n    at runTest (/tmp/RJSCPV94IQ/node_modules/.pnpm/jest-runner@26.6.3/node_modules/jest-runner/build/runTest.js:472:34)&quot;
+          ],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the Home Route is opened, it should initially consist of an HTML container element with testid attribute value as \&quot;loader\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;failed&quot;,
+          &quot;title&quot;: &quot;When the Home Route is opened, it should initially consist of an HTML container element with testid attribute value as \&quot;loader\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_4&quot;,
+          &quot;errorMessages&quot;: [
+            &quot;Error: The element(s) given to waitForElementToBeRemoved are already removed. waitForElementToBeRemoved requires that the element(s) exist(s) before waiting for removal.&quot;
+          ]
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 78,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the Home Route is opened, an HTTP GET request should be made to the given teamsApiUrl to get the list of IPL teams&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the Home Route is opened, an HTTP GET request should be made to the given teamsApiUrl to get the list of IPL teams&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_5&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 27,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request made in Home Route is successful, then the page should consist of HTML paragraph elements with text content equal to the \&quot;name\&quot; in teams received in the response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Home Route is successful, then the page should consist of HTML paragraph elements with text content equal to the \&quot;name\&quot; in teams received in the response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_6&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 892,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Home Route testsWhen the HTTP GET request made in Home Route is successful, then the page should consist of HTML image elements with alt and src values equal to the \&quot;name\&quot; and \&quot;team_image_url\&quot; in teams received in the response&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When the HTTP GET request made in Home Route is successful, then the page should consist of HTML image elements with alt and src values equal to the \&quot;name\&quot; and \&quot;team_image_url\&quot; in teams received in the response&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_7&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 79,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Home Route testsWhen a team card is clicked in Home Route, then the page should be navigated to the Team Matches Route with \&quot;/team-matches/:id\&quot; in the URL&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When a team card is clicked in Home Route, then the page should be navigated to the Team Matches Route with \&quot;/team-matches/:id\&quot; in the URL&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_8&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 5,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Home Route testsWhen a \&quot;/bad-path\&quot; is provided in the URL, then the page should be navigated to Not Found Route and consist of an HTML heading element with text content as \&quot;Page Not Found\&quot;&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;When a \&quot;/bad-path\&quot; is provided in the URL, then the page should be navigated to Not Found Route and consist of an HTML heading element with text content as \&quot;Page Not Found\&quot;&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_9&quot;,
+          &quot;errorMessages&quot;: []
+        },
+        {
+          &quot;ancestorTitles&quot;: [
+            &quot;Home Route tests&quot;
+          ],
+          &quot;duration&quot;: 98,
+          &quot;failureDetails&quot;: [],
+          &quot;failureMessages&quot;: [],
+          &quot;fullName&quot;: &quot;Home Route testsPage should consist of at least eight team cards wrapped with the Link from react-router-dom&quot;,
+          &quot;invocations&quot;: 1,
+          &quot;location&quot;: null,
+          &quot;numPassingAsserts&quot;: 0,
+          &quot;status&quot;: &quot;passed&quot;,
+          &quot;title&quot;: &quot;Page should consist of at least eight team cards wrapped with the Link from react-router-dom&quot;,
+          &quot;id&quot;: &quot;RJSCPEU9CC_TEST_10&quot;,
+          &quot;errorMessages&quot;: []
+        }
+      ],
+      &quot;failureMessage&quot;: &quot;  ● :::RJSCPEU9CC_TEST_SUITE_1:::Home Route tests › :::RJSCPEU9CC_TEST_4:::When the Home Route is opened, it should initially consist of an HTML container element with testid attribute value as \&quot;loader\&quot;:::5:::\n\n    The element(s) given to waitForElementToBeRemoved are already removed. waitForElementToBeRemoved requires that the element(s) exist(s) before waiting for removal.\n\n      209 |   it(&#x27;:::RJSCPEU9CC_TEST_4:::When the Home Route is opened, it should initially consist of an HTML container element with testid attribute value as \&quot;loader\&quot;:::5:::&#x27;, async () =&gt; {\n      210 |     renderWithBrowserRouter()\n    &gt; 211 |     await waitForElementToBeRemoved(() =&gt; screen.queryByTestId(&#x27;loader&#x27;))\n          |                                    ^\n      212 |   })\n      213 |\n      214 |   it(&#x27;:::RJSCPEU9CC_TEST_5:::When the Home Route is opened, an HTTP GET request should be made to the given teamsApiUrl to get the list of IPL teams:::5:::&#x27;, async () =&gt; {\n\n      at initialCheck (node_modules/.pnpm/@testing-library/dom@7.31.2/node_modules/@testing-library/dom/dist/wait-for-element-to-be-removed.js:16:11)\n      at waitForElementToBeRemoved (node_modules/.pnpm/@testing-library/dom@7.31.2/node_modules/@testing-library/dom/dist/wait-for-element-to-be-removed.js:39:3)\n      at Object.&lt;anonymous&gt; (src/__tests__/IPLDashboard.js:211:36)\n&quot;
+    }
+  ],
+  &quot;wasInterrupted&quot;: false
+}</div></body></html>
